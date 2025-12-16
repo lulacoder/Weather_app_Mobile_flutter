@@ -1,6 +1,13 @@
 # weather_app
 
-A new Flutter project.
+A Flutter weather app.
+
+## Data source
+
+This app uses the free Open-Meteo APIs (no API key required):
+
+- Geocoding (city name -> coordinates)
+- Forecast (current conditions + hourly + daily)
 
 ## Getting Started
 
